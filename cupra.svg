@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" fill="none">
+  <style>
+    .o  { fill:#f8f1de; stroke:#2c2317; stroke-width:3; stroke-linejoin:round; stroke-linecap:round; }
+    .l  { fill:none;    stroke:#2c2317; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+    .tl { fill:none;    stroke:#2c2317; stroke-width:1.8; stroke-linecap:round; }
+    .w  { fill:#f8f1de; stroke:#2c2317; stroke-width:3.4; }
+    .hub{ fill:none;    stroke:#2c2317; stroke-width:2; }
+    .d  { fill:#2c2317; }
+    .face { fill:#f8f1de; stroke:#2c2317; stroke-width:2.4; }
+  </style>
+
+  <!-- Espejado para que el coche mire a la derecha -->
+  <g transform="translate(300,0) scale(-1,1)">
+
+  <!-- Carrocería (morro largo y bajo) -->
+  <path class="o" d="M16,151 C14,136 17,122 31,118 L62,114 L120,94 L146,65
+    C166,62 196,62 209,65 L255,86 L261,82 L266,90 L278,111 L279,140 L272,152
+    L258,152 A30,30 0 0 0 198,152 L108,152 A30,30 0 0 0 48,152 L16,152 Z" />
+
+  <!-- Líneas de carácter laterales -->
+  <path class="l" d="M108,120 L250,111" />
+  <path class="tl" d="M112,140 L256,133" />
+
+  <!-- Ventanas -->
+  <path class="tl" d="M120,95 L169,95" />
+  <path class="tl" d="M179,95 L253,90" />
+  <path class="tl" d="M146,65 L120,95" />
+  <path class="tl" d="M209,65 L253,88" />
+  <!-- Pilar B -->
+  <rect class="d" x="171" y="65" width="6" height="30" rx="1" />
+
+  <!-- Frontal: faro y parrilla (morro más largo) -->
+  <path class="tl" d="M22,120 L48,116 L51,126 L26,130 Z" />
+  <path class="tl" d="M19,138 L38,136 M20,142 L36,141 M21,146 L35,145" />
+
+  <!-- Manetas -->
+  <path class="tl" d="M154,113 L165,113 M216,112 L227,111" />
+
+  <!-- Ruedas -->
+  <circle class="w" cx="78"  cy="150" r="30" />
+  <circle class="w" cx="228" cy="150" r="30" />
+  <circle class="hub" cx="78"  cy="150" r="13" />
+  <circle class="hub" cx="228" cy="150" r="13" />
+  <circle class="d" cx="78"  cy="150" r="3" />
+  <circle class="d" cx="228" cy="150" r="3" />
+
+  <!-- Volante / brazo conductor -->
+  <ellipse class="tl" cx="131" cy="100" rx="5" ry="9" />
+  <path class="tl" d="M146,87 L136,96" />
+
+  <!-- Pareja saludando -->
+  <circle class="face" cx="150" cy="83" r="13" />
+  <circle class="d" cx="146" cy="80" r="1.7" />
+  <circle class="d" cx="155" cy="80" r="1.7" />
+  <path class="tl" d="M144,85 Q150,91 156,85" />
+
+  <circle class="face" cx="191" cy="83" r="13" />
+  <circle class="d" cx="187" cy="80" r="1.7" />
+  <circle class="d" cx="196" cy="80" r="1.7" />
+  <path class="tl" d="M185,85 Q191,91 197,85" />
+  <!-- brazo que saluda (por la ventana, visible bajo la baca) -->
+  <path class="l" d="M198,81 L208,70" />
+  <circle class="face" cx="210" cy="68" r="4.5" />
+
+  <!-- Baca -->
+  <ellipse class="o" cx="177" cy="62" rx="42" ry="5" />
+
+  <!-- Maleta inferior -->
+  <rect class="o" x="145" y="41" width="64" height="18" rx="4" />
+  <path class="tl" d="M169,41 Q177,34 185,41" />
+  <path class="tl" d="M149,58 L166,42 M161,58 L178,42 M173,58 L190,42 M185,58 L202,42 M197,58 L208,48" />
+
+  <!-- Maleta superior -->
+  <rect class="o" x="155" y="23" width="44" height="18" rx="4" />
+  <path class="tl" d="M169,23 Q177,16 185,23" />
+  <path class="tl" d="M159,40 L175,24 M171,40 L187,24 M183,40 L198,25" />
+  </g>
+</svg>

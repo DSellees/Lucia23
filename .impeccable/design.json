@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-15T15:30:00Z",
+  "title": "Design System: L23",
+  "extensions": {
+    "colorMeta": {
+      "travel-ink": {
+        "role": "primary",
+        "displayName": "Tinta de viaje",
+        "canonical": "#2c2317",
+        "tonalRamp": ["#211a11", "#2c2317", "#493b28", "#6a583e", "#927d5c", "#b9a789", "#ded2bb", "#f6f0e4"]
+      },
+      "map-paper": {
+        "role": "secondary",
+        "displayName": "Papel de mapa",
+        "canonical": "#e6d6b3",
+        "tonalRamp": ["#332c1d", "#544a32", "#796c4a", "#9e9069", "#c0b187", "#d7c8a4", "#e6d6b3", "#f6efdd"]
+      },
+      "wax-gold": {
+        "role": "primary",
+        "displayName": "Oro de cera",
+        "canonical": "#c4a65f",
+        "tonalRamp": ["#2b210e", "#4f3d1b", "#735b2b", "#967a3c", "#b4984f", "#c4a65f", "#ddc88d", "#f4e9c5"]
+      },
+      "letter-paper": {
+        "role": "neutral",
+        "displayName": "Papel de carta",
+        "canonical": "#fffdf9",
+        "tonalRamp": ["#292724", "#4a4742", "#6d6962", "#918c83", "#b6b0a5", "#d9d4cb", "#efebe4", "#fffdf9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Ceremonial",
+        "purpose": "Monograma y título de la carta."
+      },
+      "handwritten": {
+        "displayName": "Anotación de viaje",
+        "purpose": "Título, etiquetas y misterios del mapa."
+      },
+      "body": {
+        "displayName": "Carta editorial",
+        "purpose": "Mensaje y texto narrativo."
+      },
+      "label": {
+        "displayName": "Control discreto",
+        "purpose": "Botones secundarios y pistas."
+      }
+    },
+    "shadows": [
+      {
+        "name": "letter-layer",
+        "value": "0 -12px 40px rgba(60, 45, 20, 0.25)",
+        "purpose": "Separa físicamente la carta abierta del sobre."
+      },
+      {
+        "name": "wax-seal",
+        "value": "0 8px 18px rgba(70, 50, 12, 0.4)",
+        "purpose": "Hace que el sello se perciba como un objeto táctil."
+      },
+      {
+        "name": "journey-action",
+        "value": "0 6px 16px rgba(120, 90, 30, 0.25)",
+        "purpose": "Eleva únicamente la acción principal."
+      }
+    ],
+    "motion": [
+      {
+        "name": "scene-transition",
+        "value": "750ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Entrada y salida de escenas completas."
+      },
+      {
+        "name": "journey-travel",
+        "value": "700ms–2400ms cubic-bezier(0.45, 0, 0.55, 1)",
+        "purpose": "Movimiento proporcional de actores entre paradas."
+      },
+      {
+        "name": "arrival-reveal",
+        "value": "spring(300, 16)",
+        "purpose": "Revela un destino al llegar."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "portrait-mobile",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Journey Button",
+      "kind": "button",
+      "refersTo": "journey-button",
+      "description": "Acción principal que abre el recorrido desde la carta.",
+      "html": "<button class=\"ds-journey-button\">Descubre el recorrido</button>",
+      "css": ".ds-journey-button { border: 1px solid #b89b63; border-radius: 999px; background: linear-gradient(180deg, #d8bd82 0%, #c4a65f 100%); color: #3b2f18; padding: 13px 30px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.06em; box-shadow: 0 6px 16px rgba(120, 90, 30, 0.25); cursor: pointer; transition: filter 200ms, box-shadow 200ms; } .ds-journey-button:hover { filter: brightness(1.04); } .ds-journey-button:focus-visible { outline: 2px solid #5a4416; outline-offset: 3px; } .ds-journey-button:active { box-shadow: 0 3px 9px rgba(120, 90, 30, 0.25); }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "text-button",
+      "description": "Control secundario para volver o cerrar sin competir con la historia.",
+      "html": "<button class=\"ds-text-button\">← Volver a la carta</button>",
+      "css": ".ds-text-button { min-height: 44px; border: 0; border-bottom: 1px solid rgba(60, 47, 28, 0.4); background: transparent; color: #5a4a2c; padding: 10px 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1rem; letter-spacing: 0.03em; cursor: pointer; transition: color 200ms, border-color 200ms; } .ds-text-button:hover { color: #2c2317; border-color: #2c2317; } .ds-text-button:focus-visible { outline: 2px solid #5a4a2c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Wax Seal",
+      "kind": "custom",
+      "refersTo": "wax-seal",
+      "description": "Objeto de apertura y firma visual de la experiencia.",
+      "html": "<button class=\"ds-wax-seal\" aria-label=\"Abrir la carta\">L23</button>",
+      "css": ".ds-wax-seal { width: 104px; height: 104px; border: 0; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #f4dd97 0%, #d3a94f 42%, #a9781f 100%); color: #5a4416; font-family: 'Playfair Display', Georgia, serif; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.02em; box-shadow: 0 8px 18px rgba(70, 50, 12, 0.4), inset 0 2px 3px rgba(255, 245, 205, 0.6), inset 0 -5px 9px rgba(90, 62, 16, 0.55); cursor: pointer; transition: filter 200ms, box-shadow 200ms; } .ds-wax-seal:hover { filter: brightness(1.04); } .ds-wax-seal:focus-visible { outline: 3px solid #5a4416; outline-offset: 5px; } .ds-wax-seal:active { box-shadow: 0 4px 10px rgba(70, 50, 12, 0.4), inset 0 2px 3px rgba(255, 245, 205, 0.6), inset 0 -5px 9px rgba(90, 62, 16, 0.55); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El diario de viaje ilustrado",
+    "overview": "L23 debe sentirse como una pieza personal encontrada entre las páginas de un diario: papel, tinta, caligrafía y pequeños objetos que cobran vida. El sistema es romántico, juguetón y artesanal, con controles delicados y táctiles.",
+    "keyCharacteristics": [
+      "Composición vertical y de una sola acción principal por escena.",
+      "Papeles claros, tinta marrón muy oscura y oro envejecido.",
+      "Ilustración monocromática de línea fina.",
+      "Movimiento narrativo, pausado y continuo.",
+      "Capas de papel con sombras ambientales suaves."
+    ],
+    "rules": [
+      {
+        "name": "The Ink-on-Paper Rule",
+        "body": "Toda ilustración del recorrido usa una sola tinta oscura y rellenos tomados del papel; quedan prohibidos los iconos multicolor.",
+        "section": "colors"
+      },
+      {
+        "name": "The Rare Gold Rule",
+        "body": "El oro pertenece al sello, al CTA y a detalles físicos de la carta. Nunca se usa como decoración repartida por toda la pantalla.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Voices Rule",
+        "body": "Playfair habla en momentos ceremoniales, Cormorant explica y Caveat anota el viaje. No intercambiar sus funciones.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Layers Rule",
+        "body": "Las sombras describen una capa física. Si una sombra no explica qué papel está por encima de otro, debe eliminarse.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do mantener una sola acción principal por escena.",
+      "Do utilizar la tinta de viaje para todo actor o destino nuevo del mapa.",
+      "Do conservar la continuidad entre sobre, carta, coche y paseo mediante transiciones narrativas.",
+      "Do diseñar primero para móvil vertical y objetivos táctiles de al menos 44px."
+    ],
+    "donts": [
+      "Don't introducir una estética genérica de aplicación comercial.",
+      "Don't crear interfaces densas ni añadir controles que compitan con la sorpresa.",
+      "Don't usar elementos que rompan el carácter ilustrado de la carta.",
+      "Don't añadir cambios bruscos respecto al ritmo de animación existente.",
+      "Don't hacer que la experiencia se sienta fría, técnica ni recargada."
+    ]
+  }
+}
