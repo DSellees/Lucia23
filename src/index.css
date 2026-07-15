@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  background: radial-gradient(circle at 50% 20%, #efe9df 0%, #ded4c4 55%, #c9bda8 100%);
+  color: #2c2620;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

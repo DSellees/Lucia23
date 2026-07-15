@@ -1,0 +1,27 @@
+.bg-music {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  z-index: 80;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(184, 155, 99, 0.55);
+  border-radius: 50%;
+  background: rgba(246, 241, 231, 0.92);
+  color: #5a4a2c;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(60, 45, 20, 0.16);
+  backdrop-filter: blur(6px);
+}
+
+.bg-music--on {
+  background: linear-gradient(180deg, #d8bd82 0%, #c4a65f 100%);
+  color: #3b2f18;
+}
+
+.bg-music:focus-visible {
+  outline: 2px solid #5a4a2c;
+  outline-offset: 3px;
+}
